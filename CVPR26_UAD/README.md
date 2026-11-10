@@ -43,6 +43,8 @@ Evaluate with a single GPU:
 python test.py --config_file configs/UAD.yml TEST.WEIGHT transformer_120.pth
 ```
 
+The trained UAD model weights and training logs are available [here](https://drive.google.com/drive/folders/14X9qbVKsuFLmRUYbOoleeZYcpzzqqemz?usp=drive_link).
+
 ## Acknowledgement
 
 - Our implementation is built on [TransReID](https://github.com/damo-cv/TransReID).
